@@ -45,7 +45,7 @@ I enjoy solving complex problems, understanding how systems work behind the scen
     <tr>
       <td width="50%" valign="top">
         <h3><strong><a href="https://github.com/LyzetteJamias/CSPath">CSPath</a></strong></h3>
-        <p>I built the logic and UI/UX design of a Java-based Android application that matches Computer Science students with internships, identifies skill gaps, and recommends personalized learning roadmaps..</p>
+        <p>I built the logic and UI/UX design of a Java-based Android application that matches Computer Science students with internships, identifies skill gaps, and recommends personalized learning roadmaps.</p>
         <p>
           <img src="https://img.shields.io/badge/Java-211C33?style=flat&amp;logo=openjdk&amp;logoColor=F89820" alt="Java">
           <img src="https://img.shields.io/badge/Android-211C33?style=flat&amp;logo=android&amp;logoColor=3DDC84" alt="Android">
