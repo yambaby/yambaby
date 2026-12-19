@@ -75,7 +75,7 @@ I enjoy solving complex problems, understanding how systems work behind the scen
         <a href="https://github.com/yambaby/palay-production-regression#results">Compare model results →</a>
       </td>
       <td width="50%" valign="top">
-        <h3><strong><a href="https://github.com/yambaby/PASS">PASS · Pedestrian Awareness Speed-monitoring and Safety System</a></strong></h3>
+        <h3><strong><a href="https://github.com/yambaby/PASS">PASS</a></strong></h3>
         <p>I helped build a crossing prototype that uses two infrared sensors to estimate a model car’s speed and arrival time.</p>
         <p>
           <img src="https://img.shields.io/badge/Arduino%20Uno-211C33?style=flat&amp;logo=arduino&amp;logoColor=52D0CF" alt="Arduino Uno">
