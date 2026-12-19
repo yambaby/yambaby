@@ -9,7 +9,7 @@
 </p>
 
 ## 👨‍💻 about_me
-I'm Liam Buendia, a second-year Computer Science student at **Batangas State University**, pursuing **AI engineering and full-stack development** with a focus on backend engineering.
+I'm Liam Buendia, a second-year Computer Science student at Batangas State University, pursuing **AI engineering and full-stack development** with a focus on backend engineering.
 
 I enjoy solving complex problems, understanding how systems work behind the scenes, and exploring how AI and automation can improve everyday applications.
 
