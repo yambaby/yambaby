@@ -16,26 +16,26 @@ I enjoy solving complex problems, understanding how systems work behind the scen
 ## 💻 tech_stack
 
 <p>
-  <a href="https://dev.java/"><img src="assets/violet/tech/java.svg" alt="Java"></a>
-  <a href="https://www.python.org/"><img src="assets/violet/tech/python.svg" alt="Python"></a>
-  <a href="https://learn.microsoft.com/en-us/cpp/cpp/cpp-language-reference"><img src="assets/violet/tech/cpp.svg" alt="C++"></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="assets/violet/tech/javascript.svg" alt="JavaScript"></a>
-  <a href="https://spring.io/projects/spring-boot"><img src="assets/violet/tech/spring-boot.svg" alt="Spring Boot"></a>
-  <a href="https://spring.io/projects/spring-data-jpa"><img src="assets/violet/tech/spring-data-jpa.svg" alt="Spring Data JPA"></a>
-  <a href="https://cr.openjdk.org/~iris/se/21/latestSpec/api/java.sql/java/sql/package-summary.html"><img src="assets/violet/tech/jdbc.svg" alt="JDBC"></a>
-  <a href="https://www.mysql.com/"><img src="assets/violet/tech/mysql.svg" alt="MySQL"></a>
-  <a href="https://developer.android.com/studio"><img src="assets/violet/tech/android-studio.svg" alt="Android Studio"></a>
-  <a href="https://www.postman.com/"><img src="assets/violet/tech/postman.svg" alt="Postman"></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="assets/violet/tech/html.svg" alt="HTML"></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="assets/violet/tech/css.svg" alt="CSS"></a>
-  <a href="https://numpy.org/"><img src="assets/violet/tech/numpy.svg" alt="NumPy"></a>
-  <a href="https://pandas.pydata.org/"><img src="assets/violet/tech/pandas.svg" alt="pandas"></a>
-  <a href="https://matplotlib.org/"><img src="assets/violet/tech/matplotlib.svg" alt="Matplotlib"></a>
-  <a href="https://jupyter.org/"><img src="assets/violet/tech/jupyter.svg" alt="Jupyter"></a>
-  <a href="https://git-scm.com/"><img src="assets/violet/tech/git.svg" alt="Git"></a>
-  <a href="https://github.com/"><img src="assets/violet/tech/github.svg" alt="GitHub"></a>
-  <a href="https://vercel.com/"><img src="assets/violet/tech/vercel.svg" alt="Vercel"></a>
-  <a href="https://pages.github.com/"><img src="assets/violet/tech/github-pages.svg" alt="GitHub Pages"></a>
+  <a href="https://dev.java/"><img src="assets/violet/java.svg" alt="Java"></a>
+  <a href="https://www.python.org/"><img src="assets/violet/python.svg" alt="Python"></a>
+  <a href="https://learn.microsoft.com/en-us/cpp/cpp/cpp-language-reference"><img src="assets/violet/cpp.svg" alt="C++"></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="assets/violet/javascript.svg" alt="JavaScript"></a>
+  <a href="https://spring.io/projects/spring-boot"><img src="assets/violet/spring-boot.svg" alt="Spring Boot"></a>
+  <a href="https://spring.io/projects/spring-data-jpa"><img src="assets/violet/spring-data-jpa.svg" alt="Spring Data JPA"></a>
+  <a href="https://cr.openjdk.org/~iris/se/21/latestSpec/api/java.sql/java/sql/package-summary.html"><img src="assets/violet/jdbc.svg" alt="JDBC"></a>
+  <a href="https://www.mysql.com/"><img src="assets/violet/mysql.svg" alt="MySQL"></a>
+  <a href="https://developer.android.com/studio"><img src="assets/violet/android-studio.svg" alt="Android Studio"></a>
+  <a href="https://www.postman.com/"><img src="assets/violet/postman.svg" alt="Postman"></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="assets/violet/html.svg" alt="HTML"></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="assets/violet/css.svg" alt="CSS"></a>
+  <a href="https://numpy.org/"><img src="assets/violet/numpy.svg" alt="NumPy"></a>
+  <a href="https://pandas.pydata.org/"><img src="assets/violet/pandas.svg" alt="pandas"></a>
+  <a href="https://matplotlib.org/"><img src="assets/violet/matplotlib.svg" alt="Matplotlib"></a>
+  <a href="https://jupyter.org/"><img src="assets/violet/jupyter.svg" alt="Jupyter"></a>
+  <a href="https://git-scm.com/"><img src="assets/violet/git.svg" alt="Git"></a>
+  <a href="https://github.com/"><img src="assets/violet/github.svg" alt="GitHub"></a>
+  <a href="https://vercel.com/"><img src="assets/violet/vercel.svg" alt="Vercel"></a>
+  <a href="https://pages.github.com/"><img src="assets/violet/github-pages.svg" alt="GitHub Pages"></a>
 </p>
 
 ## 📌 featured_projects
